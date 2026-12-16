@@ -1,0 +1,20 @@
+/* styles.css — the museum wall the cabinet hangs on. All game art is canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; min-height: 100%; }
+body {
+  background: radial-gradient(1200px 700px at 50% 30%, #2e4a3f 0%, #16281f 55%, #0b1712 100%);
+  font-family: Georgia, 'Times New Roman', serif;
+  display: grid; place-items: center; min-height: 100vh; overflow: hidden;
+}
+#stage { width: min(1280px, 100vw); padding: 6px; }
+#cabinet {
+  display: block; width: 100%; height: auto; border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0,0,0,.65), 0 0 0 1px rgba(216,178,90,.35);
+  cursor: crosshair; outline: none; background: #101d16;
+}
+#cabinet:focus-visible { box-shadow: 0 24px 70px rgba(0,0,0,.65), 0 0 0 3px #d8b25a; }
+#fallback {
+  margin: 6px 2px 0; text-align: center; color: #cdbd8f;
+  font-size: 13px; letter-spacing: .02em;
+}
+@media (max-height: 760px) { #fallback { display: none; } }
